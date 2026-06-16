@@ -1,0 +1,6 @@
+{
+  "name": "CV Genius AI",
+  "description": "Un assistant intelligent pour créer, personnaliser et exporter de magnifiques CV professionnels en français, anglais et arabe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
